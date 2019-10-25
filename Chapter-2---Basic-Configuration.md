@@ -17,6 +17,8 @@ The first thing you will want to do is configure the Simple Signature form to sh
 
 ⦁	At the top-right of the page click on Setup-->Apps-->Mobile Apps-->  Salesforce Navigation.  
 
+![Screenshot (51)](https://user-images.githubusercontent.com/6853052/67569357-4218af80-f74c-11e9-81a3-f8760f4046ed.png)
+
 ⦁	Select “β Sign” from the pages on the left, and use the arrow key to move it to the items on the right.  Position it near the top so that it isn’t lost.
 
 ⦁	Press the Save button.
