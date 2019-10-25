@@ -146,6 +146,7 @@ Now, save this button.
 
 ⦁	click on mobile and lightning action ,after that we find button on right side and will drag to this  on  Salesforce1 & Lightning Actions section area  and click on save .(by these effort it will also show in lightning on object page as tab )
 
+![src411](https://user-images.githubusercontent.com/6853052/67567743-172c5c80-f748-11e9-993e-90684702e6bd.jpg)
 
 > # s-Docs and COOLDOX Template Setup
 
