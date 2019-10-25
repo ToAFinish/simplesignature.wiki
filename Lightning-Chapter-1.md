@@ -22,7 +22,7 @@ This manual is a work in progress, so please do take notes and let us know if yo
  
 
 > # Introducing Salesforce.com
-[[https://github.com/ToAFinish/simplesignature/blob/master/docs/imagessrc8.png|alt=src8]]
+[[https://github.com/ToAFinish/simplesignature/docs/imagessrc8.png|alt=src8]]
 ![alt text](ToAFinish/simplesignature/docs/images/src8.png "Signature Process")
 
 Salesforce.com's CRM solution is broken down into several broad categories: Sales Cloud, Service Cloud, Data Cloud (including Jigsaw), Collaboration Cloud (including Chatter) and Custom Cloud (including Force.com).  Below, we’ll highlight a few of them.
