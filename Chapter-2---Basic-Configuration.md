@@ -109,6 +109,10 @@ backtoparent | 1 to take the user back to the parent record after the signature 
  
 ⦁	Save the Button.
 
+⦁	go to set up and after that click on object manager and select parent object and click on the  page layouts and after that click on (object name which you have selected )  layout suppose you have selected opportunity as parent object so in this page you will have to click on opportunity layout .
+
+⦁	click on mobile and lightning action ,after that we find button on right side and will drag to this  on  Salesforce1 & Lightning Actions section area  and click on save .(by these effort it will also show in lightning on object page as tab )
+
 Now, before continuing, a brief section on advanced parameters that can be used in the Paid version of the app.  If you do not have the Paid version, you can safely skip ahead.
 
 
