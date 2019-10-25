@@ -102,11 +102,13 @@ Formula | Opportunity__r.Name |
     /apex/signature__Signature?parentid={!Contact.Id}&backtoparent=1
 
 
-Parameter	Description
-parentid	This will link the new Signature with a parent record of any type.  For example, for the Contact object, you would use the standard {!Contact.Id} formula field notation.
-backtoparent	1 to take the user back to the parent record after the signature process completes, 0 (default) to leave the user on the newly created Signature record.
-
+Parameter | Description
+--------- | -----------
+parented | This will link the new Signature with a parent record of any type.  For example, for the Contact object, you would use the standard {!Contact.Id} formula field notation.
+backtoparent | 1 to take the user back to the parent record after the signature process completes, 0 (default) to leave the user on the newly created Signature record.
+ 
 ⦁	Save the Button.
+
 Now, before continuing, a brief section on advanced parameters that can be used in the Paid version of the app.  If you do not have the Paid version, you can safely skip ahead.
 
 
