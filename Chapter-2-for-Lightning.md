@@ -109,6 +109,7 @@ Now, before continuing, a brief section on advanced parameters that can be used 
 
 
 # Advanced Parameters
+
 The Paid Version of Simple Signature supports several other parameters that can be added to the URL in order to achieve advanced functionality.  For example, if you want to have an email automatically sent out requesting a signature from the contact attached to the Signature record, want to change what the form looks like, and want to attach the final PDF on the Contact, then you would construct a URL like this:
 
   >  /apex/signature__Signature?parentid={!Contact.Id}&backtoparent=1&pdftemplate=c__MyVFPage&emailpdf=1&attachpdftoparent=1&attachpdf=0 &requestedPDFName={!Contact.Name}_SignOff2017&defaultvalue_Phone__c={!Contact.MobilePhone}&defaultvalue_Email__c={!Contact.Email}&contactField=Customer_Contact__c&sdocstype=Contact&requestedform=My Form Name
@@ -132,9 +133,11 @@ defaultvalue_XXX	| The “defaultvalue_” parameter is dynamic, the parameter n
  
 #### After creating the signature button:
 
-⦁	Now go to Setup  --> click on the object manager and click on Contacts and go to   Page Layouts after that click on  contact layout that will be exist in page layouts of contacts object.   (Note: if you selected a different object as the parent, then go to the page layouts for that object, not for Contacts.)
+⦁	Now go to Setup  --> click on the object manager and click on Contacts and go to   Page Layouts after that click on  contact layout that will be exist in page layouts of contacts object.   
+> (Note: if you selected a different object as the parent, then go to the page layouts for that object, not for Contacts.)
 
-⦁	Click the Edit button next to the Page Layout that you want to add the Signature functionality to.  (Note: You might need to do this several times, depending on how many Page Layouts you are using. )(NOT REQUIRED )
+⦁	Click the Edit button next to the Page Layout that you want to add the Signature functionality to.  
+> (Note: You might need to do this several times, depending on how many Page Layouts you are using. )(NOT REQUIRED )
 
 ⦁	Go to “Related Lists” and drag down the Signatures related list onto the layout. 
 
