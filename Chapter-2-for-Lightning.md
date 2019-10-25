@@ -160,14 +160,14 @@ GitHub.com Simple Signature Sample Code Repository | .
 ---------------------------------------------------|-------------
 https://github.com/ToAFinish/simplesignature |                          
 
-2) Next, you will need to create a new VisualForce page.  Go to Setup > Develop > VisualForce Pages and click the "New" button.  If the "New" button is not available, you will need to speak with your Administrator to get additional rights.  
+2) Next, you will need to create a new VisualForce page.  Go to Setup > Custom code > VisualForce Pages and click the "New" button.  If the "New" button is not available, you will need to speak with your Administrator to get additional rights.  
 
 3) Once you see a new bank VisualForce page, fill out the Label and Name fields and then delete all of the default content that is in the main VisualForce Markup area.  Now you are ready to put the actual code in.
 
 4) Go back to the GitHub repository and this time go into the "pages" folder and click on the "CustomSignature" entry.  Copy all of the text in this page (without the line numbers), starting with <apex:page  and ending with </apex:page>.  Paste all of this text into the VisualForce Markup area in Salesforce and then Save the page.
 Congratulations.  You've done the hardest part. Now - you need to make sure everybody can see your page.
 
-5) First, go back to Setup > Develop > VisualForce Pages and find your new page on the list.  Click on the "Security" link next to the name of the new page.  A list of the profiles that can view this page will show up, you want to select all of them, or at least all of the ones who will use Simple Signature, and give them access. Save.
+5) First, go back to Setup > Custom code > VisualForce Pages and find your new page on the list.  Click on the "Security" link next to the name of the new page.  A list of the profiles that can view this page will show up, you want to select all of them, or at least all of the ones who will use Simple Signature, and give them access. Save.
 
 6) We recommend optionally giving your new page a Tab style.  To do so, go to Setup > Interface > Tabs and press "New" on the VisualForce Tabs section.  Choose the page that you created, name it, and then select a color and icon that you like.  Save.
 
