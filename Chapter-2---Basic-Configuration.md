@@ -28,6 +28,7 @@ The first thing you will want to do is configure the Simple Signature form to sh
 ⦁	Test the process using the instructions in the next chapter.
 
 ⦁	Next, go back to the Lightning web version of Salesforce to continue configuring.
+![src41](https://user-images.githubusercontent.com/6853052/67569441-8a37d200-f74c-11e9-83a1-045da4cd45ef.png)
 
 # Modifying the Signature Form
 
