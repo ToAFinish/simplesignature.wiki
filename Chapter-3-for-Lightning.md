@@ -113,7 +113,7 @@ This will help you configure the two Email Templates that go out as a part of th
 
 5) Go over to your favorite HTML editing program.  If you do not have one, then you can use a free [HTML editor online](http://htmleditor.in)  Delete any content currently in the window, and then PASTE from the clipboard the content you cut in step #4.  If you are using the online editor, it should look like this:
 
-![alt text](images/HTMLEditor.png "HTML Editor example")
+![src32](https://user-images.githubusercontent.com/6853052/67559237-230f2300-f736-11e9-9056-dcb2a29a5629.png)
 
 6. Now click on the Source button in the editor, so that you can now see the code that is behind the scenes.  You need to do this because you have to edit the URLs in the links.
 7. Find the two places in the code where the following URL is found:
