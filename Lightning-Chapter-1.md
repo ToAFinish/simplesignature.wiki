@@ -22,7 +22,8 @@ This manual is a work in progress, so please do take notes and let us know if yo
  
 
 > # Introducing Salesforce.com
-![images](simplesignature/docs/images/src8.png)
+
+![]([[https://github.com/ToAFinish/simplesignature/docs/images/src8.png|alt=src8]])
 
 ![alt text](ToAFinish/simplesignature/docs/images/src8.png "Signature Process")
 
