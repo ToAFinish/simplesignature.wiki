@@ -7,7 +7,7 @@
 he initial steps in the configuration are completed by first installing the package from the AppExchange.com app store. Make sure to Install for All Users. Even though only an Admin will configure it, you need to install for All Users so
 that they can access the pages correctly.
 
-![alt text](images/src1.png "Signature Process")
+![src1](https://user-images.githubusercontent.com/6853052/67549392-bee26400-f721-11e9-9a4c-31d12366172f.png)
 
 
 > Adding the Signature Form to Salesforce1
@@ -34,13 +34,13 @@ The next thing you need to do before beginning to use it is change what the form
 
 ⦁	At the top-right of the page click on Setup-->  user interface  -->  Custom Labels.
 
-![alt text](images/src2.png "Signature Process")
+![src2](https://user-images.githubusercontent.com/6853052/67549395-c144be00-f721-11e9-8769-727632aa0c73.png)
 ⦁	Find and then click on the Name of the Page_Title custom label.
 
 ⦁	You will then be presented with a page where you can create a “Translation” for this particular item.  To do so, press the New button.
 
 
-![alt text](images/src3.png "Signature Process")
+![src3](https://user-images.githubusercontent.com/6853052/67549397-c3a71800-f721-11e9-9012-0ea998a10df6.png)
 > * Note: If you do not see the “Translations” area shown in the screenshot above, go to Setup after that go to  Quick find box and type Translation Workbench  and then selectTranslation Settings and turn it on.  You should choose “English” or the native language of the users who will be using the form. 
 
 ⦁	Select a Language, typically “English” or the default language your users will be using, and then type in the Title you want at the top of the form.  Press the Save button, then click on the “Master Label” link, and you will see that this title is now a part of the form. 
@@ -49,7 +49,7 @@ The next thing you need to do before beginning to use it is change what the form
 
 ⦁	Now, go back to Step 3 and this time click on the Long Legal Text 1 item.  This is the text that will go under the title of the form, and before the fields and signature.  If you can fit it all in, then go ahead and do so, if not you can add text in the Long Legal Text 2 item.  Repeat Steps 4-6.
 
-![alt text](images/src4.png "Signature Process")
+![src4](https://user-images.githubusercontent.com/6853052/67549401-c7d33580-f721-11e9-9a51-b59a473de495.png)
 
 ⦁	Now do the same Steps 3-6 for any other elements you wish to change on the form.
 ⦁	To remove fields, or add custom fields to the form, go to Setup  Create  Objects and then click on the Signature object.  
@@ -92,7 +92,7 @@ Formula | Opportunity__r.Name |
 
 ⦁	For the Behavior you can select what you think is best, and for the Content Source, choose URL.  Your screen should be something like this
 
-![alt text](images/src5.png "Signature Process")
+![src5](https://user-images.githubusercontent.com/6853052/67549469-f5b87a00-f721-11e9-9520-751766b9b61c.png)
 
 ⦁	Now, for the actual URL, you must customize it depending on the parent object that you selected.  If you are using Contacts, then the URL would be this:
 
@@ -139,7 +139,7 @@ defaultvalue_XXX	| The “defaultvalue_” parameter is dynamic, the parameter n
 ⦁	Go to “Related Lists” and drag down the Signatures related list onto the layout. 
 
 
-![alt text](images/src6.png "Signature Process")
+![src6](https://user-images.githubusercontent.com/6853052/67549504-0bc63a80-f722-11e9-8e27-1fa1d868e569.png)
 
 ⦁	Edit the Signature related list to remove the standard “New” button and add the new button you just created.  Save the Layout and test it out.  
 You are done!  Happy Signing!
@@ -201,7 +201,7 @@ By default Signatures are created and then exist in Salesforce independently of 
 
 1) First, the Lead creation functionality must be turned on.  Go to Setup > Apps > Packeging > Installed Packages and click on the "Configure" link next to the Simple Signature app.  If the paid version is enabled, you will see the "Configuration Steps: Options" panel.
 
-![alt text](images/src7.png "Signature Process")
+![src7](https://user-images.githubusercontent.com/6853052/67549533-1da7dd80-f722-11e9-81a3-555b1fcf5a18.png)
  
 2) Turn on the "Create Lead on Save" option, and then press the "Save Settings" button.
 
