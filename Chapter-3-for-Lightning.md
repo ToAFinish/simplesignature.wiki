@@ -21,6 +21,9 @@ Regardless of which object will be the parent of the signature, where the signat
 - [ ] [Set up the Salesforce Site for end-users to sign on](SiteSetup.md)
 - [ ] [Set up the email template to go out when requesting signature](EmailTemplateForRequests.md)
 
+> ### * Note : The above  mentioned links provide you to direct access for the correspondence content but if you scroll to this page so you will able to see all same content according to heading Section because this page consist same content according to heading * 
+
+
 > For using Signature Requests with Quotes, please see our [Quote-specific instructions](SignatureRequestsQuotes.md).
 
 ## Testing
