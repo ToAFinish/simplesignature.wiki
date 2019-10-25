@@ -90,9 +90,11 @@ Signature Request Tracking		| | ✔
 Reports & Dashboards		| | ✔
 Automated Lead Creation | |		✔
 
-## Keep it Simple.  Get it done.
+### Keep it Simple.  Get it done.
+' '
 
 > # Before You Begin, Requirements
+' '
 
 Before you begin working with our app, you must have several components already in place and configured.  We will not cover these components in detail, but will at least point you to where you can get the information you need.
 
@@ -113,6 +115,7 @@ Simple Signature is a … simple app, so not much can go wrong, but still, we kn
 We greatly enjoy being able to provide users with and app they will find useful.  And a few of those users sometimes need us to build other things for them, so having a free version is one of the ways we showcase our work for potential clients.
 
 So, if you like the app, please leave us a positive review on the AppExchange:
-https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000DqCoUUAV  .
+
+> https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000DqCoUUAV  .
 But if you run into issues, please don't leave them there for the world to see (unless we can’t get it resolved).  Rather, contact us at support@toafinish.com and we'll work together to make this app To A FinishTM.
 
