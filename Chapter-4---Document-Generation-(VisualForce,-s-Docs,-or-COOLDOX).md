@@ -103,8 +103,9 @@ trigger copySig on signature__Signature__c (after insert, after update) {
 ![src12](https://user-images.githubusercontent.com/6853052/67550682-b3dd0300-f724-11e9-80f0-e6611e901d89.png)
  
 We recommend you copy this code from our GitHub repositor, shown below. If a more updated version of the code exists, it will most likely be here, in the “triggers” folder:
+
 GitHub.com Simple Signature Sample Code Repository | .
--------------------------------------------------- | --
+-------------------------------------------------- | -
 https://github.com/ToAFinish/simplesignature | .
 
 This code will take the signature created and will copy it back to the object you will be using with your Document Generation app, like s-Docs or COOLDOX.
