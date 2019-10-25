@@ -1,10 +1,13 @@
 # Configuring Signature Requests
+
 ## Introduction
 
 The first two usages of Simple Signature, where you sign forms independently in the free version, and where you can set up Signatures to be tied to a parent object, are both fairly easy to set up and use.  Requesting Signatures from a Contact in your Salesforce org is a bit more complicated, and requires several steps in order to work correctly:
 
 1.	Create a VisualForce page to be used in the Signature process.  This is the PDF that you will want to be the final result of the signature process.
+
 2.	Configuring the App to use this page.
+
 3.	Creating a Signature Request button to trigger the request.
 
 The end result of setting all of this up will be a full-cycle signature request process that can be used in one or more places at your organization.
