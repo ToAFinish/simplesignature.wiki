@@ -24,7 +24,7 @@ If you haven’t already, you need to set two different options in the app confi
 
 
 
-![alt text](images/src11.png "Signature Process")
+![src11](https://user-images.githubusercontent.com/6853052/67550680-b17aa900-f724-11e9-96a8-3f6080eee996.png)
 
 
 Go to Setup >Apps->packaging > Installed Packages and click on the "Configure" link next to the Simple Signature app.  If the paid version is enabled, you will see these options:
@@ -100,7 +100,7 @@ trigger copySig on signature__Signature__c (after insert, after update) {
 ```
 
 
-![alt text](images/src12.png "Signature Process")
+![src12](https://user-images.githubusercontent.com/6853052/67550682-b3dd0300-f724-11e9-80f0-e6611e901d89.png)
  
 We recommend you copy this code from our GitHub repositor, shown below. If a more updated version of the code exists, it will most likely be here, in the “triggers” folder:
 GitHub.com Simple Signature Sample Code Repository
@@ -138,7 +138,7 @@ emailpdf=1	| This tells it to email the PDF to the contact once finished. (optio
 contactField=Customer_Contact__c | This tells it which is the contact field on the current object.
 sdocstype=Opportunity | This tells s-Docs the type of object being used, so that it will take you to the s-Docs merge page immediately after signature. (optional)
 
-* For a complete list of supported parameters, please review chapter 2. 
+> `* ` For a complete list of supported parameters, please review chapter 2. 
 Now, save this button.
 
 ⦁	Still on the parent object, scroll down to the Page Layouts section and edit each layout that needs the Signature button.  Add it to the buttons area. 
@@ -158,7 +158,7 @@ If you have a document generation app, like s-Docs or COOLDOX, you have only one
 
 Let us know if you have any questions when going through this section.  It can be difficult, especially for the less-technical among us.  If you need help, reach out to us at support@toafinish.com and we will be happy to help.
 
-That's it.  You are ready to test Simple Signature with s-Docs or **COOLDOX!**
+> `That's it.  You are ready to test Simple Signature with s-Docs or` **COOLDOX!**
 
 
 > # PDF Form Creation
@@ -196,7 +196,7 @@ GitHub.com Simple Signature Sample Code Repository | .
 
 Once you have the VisualForce page that you want to use as the default for PDFs to be generated for signatures, you will need to configure the app to use it.
 
-![alt text](images/src14.png "Signature Process")
+![src14](https://user-images.githubusercontent.com/6853052/67550687-b6d7f380-f724-11e9-95ec-011a670753bc.png)
 
 **1)** Go to Setup > Apps > packaging > Installed Packages and click on the "Configure" link next to the Simple Signature app.  If the paid version is enabled, you will see these options:
 
