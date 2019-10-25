@@ -130,11 +130,10 @@ Some of the different parameters supported are listed below, using examples from
 
 COMPONENT | DESCRIPTION
 --------- | -----------
- /apex/signature__Signature	| This is the name of the Signature page.  Showing the default, but you can change it if you have a custom page.
-parentid={!Opportunity.Id}	| This is the record Id of the current object where you start from.
+ /apex/signature__Signature | This is the name of the Signature page.  Showing the default, but you can change it if you have a custom page.
+parentid={!Opportunity.Id} | This is the record Id of the current object where you start from.
 backtoparent=1	| This tells it to come back to this record after the signature.  If you change it to 0, it will stay on the Signature record when done.
-
-emailpdf=1	| This tells it to email the PDF to the contact once finished. (optional)
+emailpdf=1 | This tells it to email the PDF to the contact once finished. (optional)
 contactField=Customer_Contact__c | This tells it which is the contact field on the current object.
 sdocstype=Opportunity | This tells s-Docs the type of object being used, so that it will take you to the s-Docs merge page immediately after signature. (optional)
 
