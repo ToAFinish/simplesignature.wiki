@@ -115,6 +115,7 @@ backtoparent | 1 to take the user back to the parent record after the signature 
 
 Now, before continuing, a brief section on advanced parameters that can be used in the Paid version of the app.  If you do not have the Paid version, you can safely skip ahead.
 
+⦁	Save the Button.
 
 
 # Advanced Parameters
