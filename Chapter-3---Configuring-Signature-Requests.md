@@ -237,7 +237,7 @@ These basic instructions will help you set up a Salesforce Site that allows you 
 
 > Again, this part of the configuration will be complicated if you do not know Salesforce Sites well.  Ask a Salesforce Administrator to help you set it up, if you haven't done it before.  If you need us to help, we can do that.  Please open a case with our support team by going to the Contact Us tab with the app and filling out the form.
 
-![src33](https://user-images.githubusercontent.com/6853052/67559507-b8aab280-f736-11e9-9288-884da911d302.png)
+![Screenshot (55)](https://user-images.githubusercontent.com/6853052/67571004-78f0c480-f750-11e9-944e-c572451af1d4.png)
 
 1. If you don't already have a Site you want to use, <b>Create a new Site</b> In Lightning, go to the Setup > User Interface > Sites and Domains > Sites and create a new Site.  In Classic, go to the Setup > Develop > Sites and create a new Site.  If you have not set up your Domain Name it will ask you to do this before you can create a site.
 1. The site you set up can be called anything you like, and the critical items to consider are as follows:
