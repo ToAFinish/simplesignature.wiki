@@ -117,5 +117,6 @@ We greatly enjoy being able to provide users with and app they will find useful.
 So, if you like the app, please leave us a positive review on the AppExchange:
 
 > https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000DqCoUUAV  .
+
 But if you run into issues, please don't leave them there for the world to see (unless we can’t get it resolved).  Rather, contact us at support@toafinish.com and we'll work together to make this app To A FinishTM.
 
