@@ -29,11 +29,7 @@ Regardless of which object will be the parent of the signature, where the signat
 
 > For using Signature Requests with Quotes, please see our [Quote-specific instructions](SignatureRequestsQuotes.md).
 
-## Testing
 
-You are now ready to test the full-cycle functionality.  Go to a record of the type you determined to be the parent of the Signature object, and press the "Request Signature" button.  After a few seconds, the contact connected to that parent object should receive an email request.  When they fill it out, they should then receive the completed PDF, with the embedded signature.
-
-> If you run into any issues, please contat us using the SS Contact page.  We will be happy to help.
 
 > # PDF Form Creation
 
@@ -326,4 +322,9 @@ On the other hand, if you are using Opportunities or Quotes as the parent object
 
 Once you are finished creating the page, you will need to assign it as the one to use in your Org. For that, we need to go to [Configure the default settings](ConfigureDefaultSettings.md).
 
+## Testing
+
+You are now ready to test the full-cycle functionality.  Go to a record of the type you determined to be the parent of the Signature object, and press the "Request Signature" button.  After a few seconds, the contact connected to that parent object should receive an email request.  When they fill it out, they should then receive the completed PDF, with the embedded signature.
+
+> If you run into any issues, please contat us using the SS Contact page.  We will be happy to help.
 
