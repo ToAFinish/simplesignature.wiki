@@ -103,7 +103,9 @@ Before you begin working with our app, you must have several components already 
 A production system Salesforce.com Org will be needed in order to set up the integration.  A sandbox will be very helpful in this process as well.  Any edition, Professional and above, of Salesforce.com should work. 
 
 ⦁	Sales Cloud
+
 ⦁	Service Cloud
+
 ⦁	Custom Cloud (Force.com)
 
 > # Just out of BETA – What it Means
