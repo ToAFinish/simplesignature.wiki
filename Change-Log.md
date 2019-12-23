@@ -78,5 +78,65 @@
 * New Tab Names
 * Default Parameters from Configuration
 
+# 3.100 (to 3.100.12)
+6/7/2019 -> 9/16/2019
+
+* Unified Parameters
+* Lead Creation Duplicate Fix
+* embedded code instead of static resource
+
+# 3.101 (to 3.101.4)
+6/24/2019 -> 8/1/2019
+
+* Signature Security Augmentation
+* Statistics
+* Expanded parameters for Request page (contactField, pdftemplate, templateName, statusdefault, destinationPage, rUrl, retURL, emailpdf, attachpdf, attachpdftoparent, requestedform, requestedPDFName, deleteSignatureAfter, dateRange, multistep)
+* Unified parameters
+* Security Updates
+* Fix DateTime Field Issues
+
+# 3.102
+8/2/2019
+
+> Intended for early adopters.
+
+* Changes on Multi-Contact signatures with Steps
+* User Signatures
+* BETA of Signature on PDF
+
+# 3.109
+8/11/2019
+
+* Tweaks to Multi-Steps
+* New FieldList field for longer forms
+
+# 3.114
+8/14/2019
+
+* Email Error Reporting Improvements
+* Send Email Error Reporting
+* Checking Email Limits
+
+# 3.116
+8/21/2019
+
+* Step Automation: email templates, updates, final PDF
+* Print Signature Improvements
+* Lead Creation Status Blank	
+
+
+# 3.117 (to 3.117.8)
+8/21/2019 -> 9/12/2019
+
+* ParentLookup Field Updates
+* Step processing allows Signatures
+* Fix for some iPad alignment
+
+# 3.119 (to 3.119.9)
+8/27/2019 -> 9/30/2019
+
+* Removed CSRF requirement
+* Attachment ID population on requests
+
 
 
