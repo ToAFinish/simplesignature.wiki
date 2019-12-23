@@ -138,5 +138,44 @@
 * Removed CSRF requirement
 * Attachment ID population on requests
 
+# 3.120 (to 3.120.2)
+10/1/2019 -> 10/8/2019
 
+* Attachment ID field Populated and Attachment of Preview
+* CSRF Fixes
+* Quote Template Generation Restored
+* Code Review Updates
+* Lightning User Signature page Error Handling
 
+# 3.121 (to 3.121.16)
+10/14/2019 -> 11/6/2019
+
+* IP Address Info
+* Step Status Timestamps and more
+
+# 3.122
+11/7/2019
+
+* Lightning Popup Fix
+* New "Other Email(s)" option
+* New Send From Org Wide Email option
+
+# 3.123
+11/11/2019
+
+* Send From Org Wide Email Name
+
+# 3.124
+11/22/2019
+
+* Usage Statistics
+* Fix for blank signature
+* Fix for Print feature
+
+# 3.125 (to 3.125.7)
+11/25/2019 - 12/19/2019
+
+* New Custom Labels
+* Email Stats to Production
+* Surface Flow Errors
+* Dynamic Name field for Lookups
