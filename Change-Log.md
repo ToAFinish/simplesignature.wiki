@@ -1,3 +1,87 @@
+# 3.12
+7/25/2017
+
+* Adds multiple dates and contacts to a request
+
+# 3.13
+7/25/2017
+
+* Global "getContactList" method
+* Adds all relevant fields into the cloning function Update to Permission Set to include all Signature fields
+* Attachment creation in future code
+
+# 3.14
+8/14/2017
+
+* pi - new VF component, simpler custom forms, fix multiple signature record creation on same form
+
+# 3.15
+10/5/2017
+
+* Dual signature
+* Scheduled signature deletions
+* Dynamic Options
+
+# 3.18
+10/23/2017
+
+* Quote Fixes
+* Dynamic Lookups
+
+# 3.20
+11/2/2017
+
+* save value functionality added to regular and email signature pages
+* fix of duplicates
+
+# 3.21
+11/17/2017
+
+* Adds Save and New, and Cancel buttons
+
+# 3.24
+11/27/2017
+
+* Partner without existing sig record
+
+# 3.25
+12/1/2017
+
+* Added CCs from Org-Wide Email addresses starting with "SignatureComplete"
+
+# 3.28
+12/21/2017
+
+* Default values for input fields
+
+# 3.29
+1/3/2018
+
+* Send Email from Apex option, Process custom option
+
+# 3.34
+1/17/2018
+
+* Standalone Fields Multiple Attachments Email from non-Contacts
+
+# 3.37
+1/23/2018
+
+* Report fix, CC and BCC options
+* Not Accepted status
+
+# 3.45
+3/20/2018
+
+* New Language parameter
+* New DefaultFilterField parameter
+* New DefaultFilterValue parameter
+
+
+
+
+
+
 # 3.89 (to 3.89.11)
 12/7/2018 -> 2/26/2019
 
