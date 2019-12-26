@@ -1,3 +1,5 @@
+# 3.9.2 APPEXCHANGE VERSION
+
 # 3.12
 7/25/2017
 
@@ -70,6 +72,12 @@
 * Report fix, CC and BCC options
 * Not Accepted status
 
+# 3.41
+2/21/2018
+
+* Save and New SF1 button fix
+* Ability to turn off Save and New
+
 # 3.45
 3/20/2018
 
@@ -77,10 +85,131 @@
 * New DefaultFilterField parameter
 * New DefaultFilterValue parameter
 
+# 3.46
+3/21/2018
 
+* new parameters: fieldhidelabel, fieldreadonly 
+* update parameter: defaultvalue to accept labels
+* new fields: FieldSet__c and Language__c
 
+# 3.47
+3/26/2018
 
+* New parameter: statusdefault
+* New parameter: destinationPage
+* New parameter: retURL
 
+# 3.50
+4/11/2018
+
+* New options in the configure page
+* Fix email to bounced address
+
+# 3.56
+5/1/2018
+
+* New "ParameterField" parameter for formulas
+
+# 3.59
+5/9/2018
+
+* Field Updates custom setting functionality
+* New hideBlanks parameter
+
+# 3.60
+5/11/2018
+
+* NULL value fix for default value custom settings
+
+# 3.61
+5/13/2018
+
+* New version of Field Updates with SaveValues class
+* Values of "No" will now show up in fieldset
+* Fixed for European Dates
+
+# 3.62
+5/14/2018
+
+* New ForceOverwrite field
+* Hiding "No" value parameters passed in
+* Fix of Setup Page License Creation
+* rUrl Fix for external websites
+
+# 3.63
+5/17/2018
+
+* Language no longer forcing standard values
+* Multiple Signature records visible to VF pages
+
+# 3.64
+5/22/2018
+
+* Field Value object
+* Cancel working with parent object errors
+
+# 3.65
+6/8/2018
+
+* New CC Record Owner's Role Hierarchy
+* Fix for multiple parent lookups
+
+# 3.66
+7/7/2018
+
+* Attach PDF to Contact if Contact not Parent
+* Remove disabling button on email signature
+* Files Support
+* In-form requests
+* Dynamic field filters and population.
+
+# 3.69
+7/9/2018
+
+* Print Signature field set update
+* Fixed deprecated fileuploads
+* Restrict batch signature runs on insert with synchronous option turned on. 
+* Turned off restrictions on requests with no email.
+* Support for multiple signatures in code (SignatureIDs__c and Signature__c fields)
+
+# 3.70
+8/6/2018
+
+* Phone Verification
+* Expanded lookup search to words inside a phrases
+
+# 3.71
+8/24/2018
+
+* New Lightning Component
+
+# 3.76
+10/5/2018
+
+* Quotes Support
+* Phone Verification Usage
+
+# 3.85
+10/22/2018
+
+* Signature Publishing via Email
+
+# 3.86
+10/23/2018
+
+* Unified Signature Page for Sites
+
+# 3.87
+10/29/2018
+
+* New multiple PDF fix
+* Update Clicked and Viewed fields if blank and status matches
+
+# 3.88
+10/30/2018
+
+* Allow regular Signature page to update Clicked status
+* Removed need for Chatter
 
 # 3.89 (to 3.89.11)
 12/7/2018 -> 2/26/2019
