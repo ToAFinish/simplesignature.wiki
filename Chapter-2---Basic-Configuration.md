@@ -212,7 +212,7 @@ Test, test, test and if you run into issue, you can move the URL back until you 
 
 By default Signatures are created and then exist in Salesforce independently of other records.  However, in the Paid Version of Simple Signature, it is possible to have a Lead Created immediately each time somebody signs via the Signature page that was set up in the previous steps.  Here are the necessary steps.
 
-1) First, the Lead creation functionality must be turned on.  Go to Setup > Apps > Packeging > Installed Packages and click on the "Configure" link next to the Simple Signature app.  If the paid version is enabled, you will see the "Configuration Steps: Options" panel.
+1) First, the Lead creation functionality must be turned on.  Go to Setup > Apps > Packaging > Installed Packages and click on the "Configure" link next to the Simple Signature app.  If the paid version is enabled, you will see the "Configuration Steps: Options" panel.
 
 ![src7](https://user-images.githubusercontent.com/6853052/67549533-1da7dd80-f722-11e9-81a3-555b1fcf5a18.png)
  
