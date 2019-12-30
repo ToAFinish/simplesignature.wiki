@@ -83,7 +83,7 @@ the &quot;SampleOpportunityPDF&quot; entry. Copy all of the text in this page (w
 numbers), starting with &lt;apex:page and ending with &lt;/apex:page&gt;. Paste all of this text
 into the VisualForce Markup area in Salesforce and then Save the page.
 
-**7)** First, go back to Setup &gt; custom code&gt; VisualForce Pages and find your new page on
+**7)** First, go back to Setup &gt; custom code &gt; VisualForce Pages and find your new page on
 the list at the same page. Click on the &quot;Security&quot; link next to the name of the new page.
 A list of the profiles that can view this page will show up, you want to select all of them,
 or at least all of the ones who will use Simple Signature, and give them access. Save.
@@ -95,7 +95,7 @@ your Org.
 `Once you have the VisualForce page that you want to use as the default for PDFs to be
 generated for signatures, you will need to configure the app to use it.`
 
-**1)** Go to Setup &gt; Apps &gt; packaging&gt; Installed Packages and click on the &quot;Configure&quot; link
+**1)** Go to Setup &gt; Apps &gt; packaging &gt; Installed Packages and click on the &quot;Configure&quot; link
 next to the Simple Signature app. If the paid version is enabled, you will see these
 options:
 
