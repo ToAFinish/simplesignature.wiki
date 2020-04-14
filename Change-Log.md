@@ -430,7 +430,7 @@
 4/8/2020 to 
 
 * Community Support for Files
-* Attachment PDF on Signature forms
-* new "showattachmentid" parameter	
+* Attachment PDFs embedded on Signature forms
+* new "showattachmentid" parameter to embed existing PDFs (static resources or attachments)	
 * Email + Lastname + Firstname linking for Contacts and Leads
 
