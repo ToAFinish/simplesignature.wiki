@@ -385,10 +385,52 @@
 * Fix for blank signature
 * Fix for Print feature
 
-# 3.125 (to 3.125.7)
-11/25/2019 - 12/19/2019
+# 3.125 (to 3.125.9)
+11/25/2019 - 1/8/2020
 
 * New Custom Labels
 * Email Stats to Production
 * Surface Flow Errors
 * Dynamic Name field for Lookups
+* Permission Set tweak for Platform users
+* Second signature javascript update
+
+# 3.126 (to 3.126.21)
+1/9/2020 to 2/19/2020
+
+* LWC Signature Forms, Release 1
+* SignatureHandler duplicate fields SOQL Query fix
+* Fix for PDF Template not overwriting with default
+* Null error handling on import of experience IDs
+* Signature Publisher fix for multiple step processes
+* Android fix when returning from Signature in new Mobile App
+* Security updates
+
+# 3.127
+3/3/2020
+
+* Removed Chatter Requirement for install
+* Lightning and LWC Form Updates
+* Send Email Template field
+
+# 3.128 (to 3.128.4)
+3/9/2020 to 3/17/2020
+
+* New Lightning-first Documentation
+* First release of Flow plugin
+* Attach file to Contact when not Parent object	
+* Update to Signature linking based on Email
+
+# 3.129 (to 3.129.1)
+3/19/2020 to 4/4/2020
+
+* Security Updates and improvements
+
+# 3.130 (to 3.130.5)
+4/8/2020 to 
+
+* Community Support for Files
+* Attachment PDF on Signature forms
+* new "showattachmentid" parameter	
+* Email + Lastname + Firstname linking for Contacts and Leads
+
