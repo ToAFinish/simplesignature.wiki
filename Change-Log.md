@@ -426,11 +426,28 @@
 
 * Security Updates and improvements
 
-# 3.130 (to 3.130.5)
-4/8/2020 to 
+# 3.130 (to 3.130.6)
+4/8/2020 to 4/24/2020
 
 * Community Support for Files
 * Attachment PDFs embedded on Signature forms
 * new "showattachmentid" parameter to embed existing PDFs (static resources or attachments)	
 * Email + Lastname + Firstname linking for Contacts and Leads
 
+# 3.131 (to 3.131.1)
+4/21/2020 to 4/30/2020
+
+* Static Attachments for Signature Requests made easier with new field and "staticattachmentids" parameter	
+* Apex Class Sharing Updates
+* Security Scan False Positive Notations
+
+# 3.131 (to 3.131.1)
+4/21/2020 to 4/30/2020
+
+* Static Attachments for Signature Requests made easier with new field and "staticattachmentids" parameter	
+
+# 3.132 (to 3.132.1)
+4/30/2020 to 5/4/2020
+
+* Security Updates
+* Fix for duplicate emails on signature completion
