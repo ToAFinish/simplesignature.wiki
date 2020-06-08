@@ -446,8 +446,11 @@
 
 * Static Attachments for Signature Requests made easier with new field and "staticattachmentids" parameter	
 
-# 3.132 (to 3.132.1)
-4/30/2020 to 5/4/2020
+# 3.132 (to 3.132.17)
+4/30/2020 to 6/1/2020
 
 * Security Updates
 * Fix for duplicate emails on signature completion
+* Fix for multi-signature feature not working in some situations
+* EmbedPDF option fix for Classic forms
+
