@@ -446,11 +446,18 @@
 
 * Static Attachments for Signature Requests made easier with new field and "staticattachmentids" parameter	
 
-# 3.132 (to 3.132.17)
-4/30/2020 to 6/1/2020
+# 3.132 MAJOR RELEASE (to 3.132.19)
+4/30/2020 to 6/25/2020
 
 * Security Updates
 * Fix for duplicate emails on signature completion
 * Fix for multi-signature feature not working in some situations
 * EmbedPDF option fix for Classic forms
+
+# 3.134 (UNRELEASED) (to 3.134.13)
+6/16/2020 to 7/10/2020
+
+* Google Docs integration
+* Fix for sDocs to document-level merge
+* Integrated Templates and Process system
 
