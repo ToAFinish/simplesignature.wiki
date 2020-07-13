@@ -454,10 +454,11 @@
 * Fix for multi-signature feature not working in some situations
 * EmbedPDF option fix for Classic forms
 
-# 3.134 (UNRELEASED) (to 3.134.13)
-6/16/2020 to 7/10/2020
+# 3.134 (UNRELEASED) (to 3.134.16)
+6/16/2020 to 7/13/2020
 
 * Google Docs integration
 * Fix for sDocs to document-level merge
 * Integrated Templates and Process system
+* Full sDocs Template Integration
 
