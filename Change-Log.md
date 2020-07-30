@@ -454,11 +454,26 @@
 * Fix for multi-signature feature not working in some situations
 * EmbedPDF option fix for Classic forms
 
-# 3.134 (UNRELEASED) (to 3.134.16)
-6/16/2020 to 7/13/2020
+# 3.134 (UNRELEASED) (to 3.134.23)
+6/16/2020 to 7/23/2020
 
 * Google Docs integration
 * Fix for sDocs to document-level merge
 * Integrated Templates and Process system
 * Full sDocs Template Integration
+* Flow Signature updates
+
+# 3.135 (UNRELEASED) (to 3.135.1)
+7/24/2020 to 7/27/2020
+
+* New Configuration Page, all Lightning
+* Additional Custom Labels in Lightning Components
+* New "eSignatureAgreement" Custom Label
+* New "fieldheader" parameter, allowing sub-headers in form
+* "Is Field Reference?" parameter change to allow multiple fields to populate, along with hard-coded values
+
+# 3.136 (UNRELEASED) 
+7/24/2020
+
+* Globalization of several parameters to allow custom copies of BasicSignaturePDF and printSignature pages
 
