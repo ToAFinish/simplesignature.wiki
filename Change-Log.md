@@ -1,4 +1,4 @@
-# 3.9.2 APPEXCHANGE VERSION
+# 3.138.12 APPEXCHANGE VERSION
 
 # 3.12
 7/25/2017
@@ -472,8 +472,8 @@
 
 * Globalization of several parameters to allow custom copies of BasicSignaturePDF and printSignature pages
 
-# 3.138 (to 3.138.11)
-9/1/2020 to 9/17/2020
+# 3.138 (to 3.138.12)
+9/1/2020 to 9/18/2020
 
 * Security Scan Fixes
 * Site Guest User Security restrictions
