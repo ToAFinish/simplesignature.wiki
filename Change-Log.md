@@ -441,15 +441,10 @@
 * Apex Class Sharing Updates
 * Security Scan False Positive Notations
 
-# 3.131 (to 3.131.1)
-4/21/2020 to 4/30/2020
+# 3.132 MAJOR RELEASE (to 3.132.21)
+4/30/2020 to 9/17/2020
 
-* Static Attachments for Signature Requests made easier with new field and "staticattachmentids" parameter	
-
-# 3.132 MAJOR RELEASE (to 3.132.19)
-4/30/2020 to 6/25/2020
-
-* Security Updates
+* Multiple Security Updates
 * Fix for duplicate emails on signature completion
 * Fix for multi-signature feature not working in some situations
 * EmbedPDF option fix for Classic forms
@@ -472,8 +467,19 @@
 * New "fieldheader" parameter, allowing sub-headers in form
 * "Is Field Reference?" parameter change to allow multiple fields to populate, along with hard-coded values
 
-# 3.136 (UNRELEASED) 
-7/30/2020
+# 3.136 (UNRELEASED) (to 3.137.8)
+7/30/2020 to 8/28/2020
 
 * Globalization of several parameters to allow custom copies of BasicSignaturePDF and printSignature pages
+
+# 3.138 (to 3.138.11)
+9/1/2020 to 9/17/2020
+
+* Security Scan Fixes
+* Site Guest User Security restrictions
+* New Site Signature Connected App
+* New Google Template Merge field filters
+* New options in the Signature Report
+* Expire feature parameter
+* Visual Loading indicators
 
