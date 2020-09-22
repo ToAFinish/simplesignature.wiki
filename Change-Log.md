@@ -472,8 +472,8 @@
 
 * Globalization of several parameters to allow custom copies of BasicSignaturePDF and printSignature pages
 
-# 3.138 (to 3.138.12)
-9/1/2020 to 9/18/2020
+# 3.138 (to 3.138.13)
+9/1/2020 to 9/21/2020
 
 * Security Scan Fixes
 * Site Guest User Security restrictions
