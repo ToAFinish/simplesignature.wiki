@@ -338,7 +338,7 @@
 * Lead Creation Status Blank	
 
 
-# 3.117 (to 3.117.8)
+# 3.117 MAJOR VERSION (to 3.117.8)
 8/21/2019 -> 9/12/2019
 
 * ParentLookup Field Updates
