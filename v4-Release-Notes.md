@@ -39,15 +39,40 @@ Due to security updates currently in many sandboxes and due to push to all orgs 
 
 ## Since Major Release 3.117.x
 
-* Lightning Web Signature forms (for speed)
-* Embedded PDFs based on the Attachment generated
-* IP Address of signee along with other security enhancements
-* Ability to send signature requests from other email
-* Signature Form in Flows
+### Lightning Web Signature forms (for speed)
+
+Lightning Web Signature forms are available in Actions for Lightning or Mobile, as well as embedded in Visualforce pages for Classic or for Signature Requests on Salesforce Sites (which use Visualforce pages only).
+
+### Embedded PDFs based on the Attachment generated
+
+Previously, if you wanted a PDF to show up on a Signature Request page, it needed to be written into the Visualforce page.  Now, simply setting the EmbedPDF field to TRUE will do the trick.  It will take the document to be signed, generate it and attach it to Files or Attachments and then display it in the Signature Form.
+
+### IP Address of signee along with other security enhancements
+
+Security has been improved with signature requests.  We now collect information such as the IP Address, Lat/Long Geo Coordinates, and a Digital Signature, which indicates the device that was used to sign the form.  In addition, we have signature expiration and passwords, which reduce the ability for the wrong person to sign a document.  Finally, we have the option of signee acceptance of e-Signature usage.
+
+### Ability to send signature requests from other email
+
+Org-Wide Email addresses can now be set up so that a particular user can send out signature requests, rather than the user who creates the request.  This enables a single person to be responsible for electronic signatures.
+
+### Signature Form in Flows
+
+A plugin for Flows has been created which works as a node which can be attached anywhere in a flow that a signature needs to be collected.
 
 ## Since Major Release 3.9.x
 
-* sDocsType parameter enablement for Lightning
-* Signature Experiences
-* User Signatures (Counter-signatures)
-* Multiple Step Signatures release
+### sDocsType parameter enablement for Lightning
+
+SDocs is now fully supported in Classic as well as in Lightning.  (Of course, we prefer that you use the new Google Docs integration!)
+
+### Signature Experiences
+
+Rather than embedding multiple parameters in the URL of the Signature Form, you are now able to add a single parameter for an ExperienceID and then build out the Experience in our configuration page.
+
+### User Signatures (Counter-signatures)
+
+A new Lightning Page collects user signatures that can then be attached to a signature process so that after a Signature Requests is signed by the client, the Salesforce user's signature can be automatically added to the document before the final PDF is generated and attached to Salesforce and/or sent back to the client.
+
+### Multiple Step Signatures official release
+
+Signature Requests from multiple people are not available by simply marking a Signature Request as being a using Multiple Steps.  The first Step is created automatically, and additional "Step" records can be created via Process Builder, each one either firing immediately, or waiting for prior signatures to be processed before being sent.
