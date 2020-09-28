@@ -1,4 +1,4 @@
-# 3.138.13 APPEXCHANGE VERSION
+# 3.138.16 APPEXCHANGE VERSION
 
 # 3.12
 7/25/2017
@@ -472,8 +472,8 @@
 
 * Globalization of several parameters to allow custom copies of BasicSignaturePDF and printSignature pages
 
-# 3.138 (to 3.138.13)
-9/1/2020 to 9/21/2020
+# 3.138 (to 3.138.16)
+9/1/2020 to 9/28/2020
 
 * Security Scan Fixes
 * Site Guest User Security restrictions
@@ -482,4 +482,5 @@
 * New options in the Signature Report
 * Expire feature parameter
 * Visual Loading indicators
+* Improvements for Mobile PDF on sign page
 
