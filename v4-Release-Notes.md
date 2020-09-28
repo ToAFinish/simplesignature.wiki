@@ -17,15 +17,25 @@ After many delays this year, due to a new security review automatically schedule
 
 _Please note that these dates do not apply if you are on an exclusion list._
 
-# New And Improved Features
+# New And Improved Features (Highlights)
 
-This update bundles a large number of fixes and improvements in multiple areas.  Below are a few new notable features since the last major version on the AppExchange.
+This update bundles a large number of fixes and improvements in multiple areas.  Below are a few new notable features since the last major version on the AppExchange.  (For all updates, see our [Change Log](https://github.com/ToAFinish/simplesignature/wiki/Change-Log).)
+
+_**DOCUMENTATION PAGE NUMBERS COMING BEFORE 4.0 RELEASE**_
 
 ## Since Major Release 3.132.x
 
-* Document Generation with Google Docs
-* New Configuration page in Lightning
-* New Site Signature Connected App
+### Document Generation with Google Docs
+
+Our new integration with Google Docs allows an admin to connect to a company (or personal) Google Docs account and build templates in Google Docs that then can be used to merge with Salesforce data.  These documents can then be automatically sent via email for signature, and re-generated once a signature is collected.  This feature is designed to augment the existing ability to generate PDFs using Visualforce or another document generator (sDocs, Conga, etc.).
+
+### New Configuration page in Lightning
+
+This new Lightning page is faster and features improved design.
+
+### New Site Signature Connected App
+
+Due to security updates currently in many sandboxes and due to push to all orgs around October 17th, 2020, our Signature Request security has been completely rewritten to use a connected app which admins give access to in order to collect signature requests.
 
 ## Since Major Release 3.117.x
 
