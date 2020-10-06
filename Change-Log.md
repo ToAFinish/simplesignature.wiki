@@ -1,4 +1,4 @@
-# 3.138.17 APPEXCHANGE VERSION
+# 3.139.3 APPEXCHANGE VERSION
 
 # 3.12
 7/25/2017
@@ -483,4 +483,10 @@
 * Expire feature parameter
 * Visual Loading indicators
 * Improvements for Mobile PDF on sign page
+
+# 3.139 (to 3.139.3) INTERNAL (PRE 4.0)
+9/30/2020 to 10/5/2020
+
+* Security Scan Fixes
+* GA of Send Signature Requests from Org-Wide Emails
 
