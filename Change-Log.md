@@ -1,4 +1,4 @@
-# 3.139.3 APPEXCHANGE VERSION
+# 4.0.x APPEXCHANGE VERSION
 
 # 3.12
 7/25/2017
@@ -484,9 +484,16 @@
 * Visual Loading indicators
 * Improvements for Mobile PDF on sign page
 
-# 3.139 (to 3.139.3) INTERNAL (PRE 4.0)
-9/30/2020 to 10/5/2020
+# 3.139 (to 3.139.11) INTERNAL (PRE 4.0)
+9/30/2020 to 10/19/2020
 
 * Security Scan Fixes
 * GA of Send Signature Requests from Org-Wide Emails
+
+# 4.0 MAJOR RELEASE (to 4.0.2)
+10/17/2020 to 10/19/2020
+
+* Locking down some Paid features (previously honor system)
+* New version of Implementation Guide
+* New Simple Signature 2.0 Connected App link
 
