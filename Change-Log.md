@@ -490,11 +490,11 @@
 * Security Scan Fixes
 * GA of Send Signature Requests from Org-Wide Emails
 
-# 4.0 MAJOR RELEASE (to 4.0.4)
-10/17/2020 to 10/20/2020
+# 4.0 MAJOR RELEASE (to 4.0.7)
+10/17/2020 to 10/21/2020
 
 * Locking down some Paid features (previously honor system)
 * New version of Implementation Guide
 * New Simple Signature 2.0 Connected App link
 * Automatic Contact Population on Opportunities with a Primary Contact Role (in Lightning)
-
+* Improved error handling
