@@ -490,8 +490,8 @@
 * Security Scan Fixes
 * GA of Send Signature Requests from Org-Wide Emails
 
-# 4.0 MAJOR RELEASE (to 4.0.25)
-10/17/2020 to 12/10/2020
+# 4.0 MAJOR RELEASE (to 4.0.33)
+10/17/2020 to 12/17/2020
 
 * Locking down some Paid features (previously honor system)
 * New version of Implementation Guide
@@ -501,3 +501,4 @@
 * Professional Edition fixes
 * LW component lookup fixes for automatic lookups when using defaultfilterfield_ and defaultfiltervalue_ parameters
 * Fix for defaultfilterfield_ and defaultfiltervalue_ parameters in the Experiences
+* Template error fix when set to the wrong object
