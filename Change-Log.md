@@ -502,3 +502,9 @@
 * LW component lookup fixes for automatic lookups when using defaultfilterfield_ and defaultfiltervalue_ parameters
 * Fix for defaultfilterfield_ and defaultfiltervalue_ parameters in the Experiences
 * Template error fix when set to the wrong object
+
+# 4.1 LIMITED RELEASE (to 4.1.2)
+1/12/2021 to 1/22/2021
+
+* Expanded configuration warnings
+* Earliest Signature Date field, not allowing signature until given date
