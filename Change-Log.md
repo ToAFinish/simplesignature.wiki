@@ -490,8 +490,8 @@
 * Security Scan Fixes
 * GA of Send Signature Requests from Org-Wide Emails
 
-# 4.0 MAJOR RELEASE (to 4.0.33)
-10/17/2020 to 12/17/2020
+# 4.0 MAJOR RELEASE (to 4.0.34)
+10/17/2020 to 1/28/2021
 
 * Locking down some Paid features (previously honor system)
 * New version of Implementation Guide
@@ -503,8 +503,8 @@
 * Fix for defaultfilterfield_ and defaultfiltervalue_ parameters in the Experiences
 * Template error fix when set to the wrong object
 
-# 4.1 LIMITED RELEASE (to 4.1.2)
-1/12/2021 to 1/22/2021
+# 4.1 LIMITED RELEASE (to 4.1.3)
+1/12/2021 to 1/27/2021
 
 * Expanded configuration warnings
 * Earliest Signature Date field, not allowing signature until given date
