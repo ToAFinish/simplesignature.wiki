@@ -503,8 +503,16 @@
 * Fix for defaultfilterfield_ and defaultfiltervalue_ parameters in the Experiences
 * Template error fix when set to the wrong object
 
-# 4.1 LIMITED RELEASE (to 4.1.3)
-1/12/2021 to 1/27/2021
+# 4.1 LIMITED RELEASE (to 4.1.5)
+1/12/2021 to 2/3/2021
 
 * Expanded configuration warnings
 * Earliest Signature Date field, not allowing signature until given date
+* Expanded support for PDF embeds in Signature Forms in Flows
+
+# 4.2 MAJOR RELEASE
+2/4/2021
+
+* API versioning updates
+* Twitter page deprecation
+* Install Script for Cleanup
