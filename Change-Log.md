@@ -510,9 +510,15 @@
 * Earliest Signature Date field, not allowing signature until given date
 * Expanded support for PDF embeds in Signature Forms in Flows
 
-# 4.2 MAJOR RELEASE
-2/4/2021
+# 4.2 MAJOR RELEASE (to 4.2.3)
+2/4/2021 to 2/10/2021
 
 * API versioning updates
 * Twitter page deprecation
 * Install Script for Cleanup
+
+# 4.3 MAJOR RELEASE (to 4.3.3)
+2/11/2021 to 2/12/2021
+
+* Automated Security Scan improvements
+* NEW Simple Signature NonAdmin permission set for non-admin users of the app
