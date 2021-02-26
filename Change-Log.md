@@ -517,10 +517,10 @@
 * Twitter page deprecation
 * Install Script for Cleanup
 
-# 4.3 MAJOR RELEASE (to 4.3.4)
-2/11/2021 to 2/24/2021
+# 4.3 MAJOR RELEASE (to 4.3.5)
+2/11/2021 to 2/26/2021
 
 * Automated Security Scan improvements
 * NEW Simple Signature NonAdmin permission set for non-admin users of the app
 * Mobile document generation updates for SFDC Spring '21 updates
-* Batch signature processing (asynchronous processing turned off) on Mobile
+* Batch signature processing always if turned on (asynchronous processing only if batch off)
