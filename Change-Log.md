@@ -517,10 +517,14 @@
 * Twitter page deprecation
 * Install Script for Cleanup
 
-# 4.3 MAJOR RELEASE (to 4.3.5)
-2/11/2021 to 2/26/2021
+# 4.3 MAJOR RELEASE (to 4.3.12)
+2/11/2021 to 3/5/2021
 
 * Automated Security Scan improvements
 * NEW Simple Signature NonAdmin permission set for non-admin users of the app
 * Mobile document generation updates for SFDC Spring '21 updates
 * Batch signature processing always if turned on (asynchronous processing only if batch off)
+* Professional Hosted Edition Embedded PDF upgrades
+* Professional Hosted Edition enabled field default values function (Firstname, Lastname, Email, Title)
+* NEW "preauthorized" parameter for skipping electronic signature confirmation in certain cases
+
