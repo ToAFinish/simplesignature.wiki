@@ -517,8 +517,8 @@
 * Twitter page deprecation
 * Install Script for Cleanup
 
-# 4.3 MAJOR RELEASE (to 4.3.12)
-2/11/2021 to 3/5/2021
+# 4.3 MAJOR RELEASE (to 4.3.21)
+2/11/2021 to 4/21/2021
 
 * Automated Security Scan improvements
 * NEW Simple Signature NonAdmin permission set for non-admin users of the app
@@ -527,4 +527,6 @@
 * Professional Hosted Edition Embedded PDF upgrades
 * Professional Hosted Edition enabled field default values function (Firstname, Lastname, Email, Title)
 * NEW "preauthorized" parameter for skipping electronic signature confirmation in certain cases
-
+* New Checkboxes for True/False parameters in Experience Configuration
+* New Picklists for API fieldnames in Experience Configuration
+* Experience Configuration fixes for parameters with multiple API field names as values
