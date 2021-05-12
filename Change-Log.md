@@ -531,7 +531,7 @@
 * New Picklists for API fieldnames in Experience Configuration
 * Experience Configuration fixes for parameters with multiple API field names as values
 
- # 4.5 MAJOR RELEASE
+ # 4.5 MAJOR RELEASE (to 4.5.1)
 5/10/2021 to 5/12/2021
 
 * New Labels for page and form custom verbiage
