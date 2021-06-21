@@ -544,10 +544,10 @@
 * New FormType parameters for unique Legal Text and Signature URLs between ExperienceIds
 * New hideblankfields parameter, similar to hideblanks, but allowing specific fields only
 * New submission type parameter, enabling multiple signature methods
-** Topaz submission type, integration with Topaz signature pads (www.topazsystems.com)
-** None submission type, allowing for submission of form without a signature
-** Typed submission type, allowing for automated script from a typed name
-** Paper submission type, allowing for "wet" or "ink" signatures on paper and upload of document signed
+> * Topaz submission type, integration with Topaz signature pads (www.topazsystems.com)
+> * None submission type, allowing for submission of form without a signature
+> * Typed submission type, allowing for automated script from a typed name
+> * Paper submission type, allowing for "wet" or "ink" signatures on paper and upload of document signed
 * New experienceId and parentId parameters for hard-coding Signature Pages
 * New ability to preview Google Doc in Lightning component before signing
 * Multiple bug fixes and performance improvements
