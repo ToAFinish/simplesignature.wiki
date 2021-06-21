@@ -531,9 +531,23 @@
 * New Picklists for API fieldnames in Experience Configuration
 * Experience Configuration fixes for parameters with multiple API field names as values
 
- # 4.5 MAJOR RELEASE (to 4.5.1)
-5/10/2021 to 5/12/2021
+ # 4.5 MAJOR RELEASE (to 4.5.2)
+5/10/2021 to 5/20/2021
 
 * New Labels for page and form custom verbiage
 * Pre-cached Form Elements for decreased VF page load time
 * Skip PDF Attachment field for Email Template PDF options
+
+# 4.6-4.10 LIMITED RELEASE
+6/8/2021 to 6/21/2021
+
+* New FormType parameters for unique Legal Text and Signature URLs between ExperienceIds
+* New hideblankfields parameter, similar to hideblanks, but allowing specific fields only
+* New submission type parameter, enabling multiple signature methods
+** Topaz submission type, integration with Topaz signature pads (www.topazsystems.com)
+** None submission type, allowing for submission of form without a signature
+** Typed submission type, allowing for automated script from a typed name
+** Paper submission type, allowing for "wet" or "ink" signatures on paper and upload of document signed
+* New experienceId and parentId parameters for hard-coding Signature Pages
+* New ability to preview Google Doc in Lightning component before signing
+* Multiple bug fixes and performance improvements
