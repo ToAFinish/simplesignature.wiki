@@ -538,8 +538,8 @@
 * Pre-cached Form Elements for decreased VF page load time
 * Skip PDF Attachment field for Email Template PDF options
 
-# 4.6-4.10 LIMITED RELEASE
-6/8/2021 to 6/21/2021
+# 4.11 LIMITED RELEASE (to 4.11.1)
+6/8/2021 to 6/23/2021
 
 * New FormType parameters for unique Legal Text and Signature URLs between ExperienceIds
 * New hideblankfields parameter, similar to hideblanks, but allowing specific fields only
@@ -551,3 +551,8 @@
 * New experienceId and parentId parameters for hard-coding Signature Pages
 * New ability to preview Google Doc in Lightning component before signing
 * Multiple bug fixes and performance improvements
+* Automated default settings on install
+* Changed "Use Files instead of Attachments" to default ON except in Legacy mode
+* Changed "Email Requested Signature with PDF Attachment" to default ON except in Legacy mode
+* Changed "Process Signatures In Page (Synchronously)" to default OFF except in Legacy mode
+* Changed "Create Lead on Save" to default OFF except in Legacy mode
