@@ -538,8 +538,8 @@
 * Pre-cached Form Elements for decreased VF page load time
 * Skip PDF Attachment field for Email Template PDF options
 
-# 4.11 LIMITED RELEASE (to 4.11.2)
-6/8/2021 to 6/24/2021
+# 4.11 LIMITED RELEASE (to 4.11.9)
+6/8/2021 to 7/20/2021
 
 * New FormType parameters for unique Legal Text and Signature URLs between ExperienceIds
 * New hideblankfields parameter, similar to hideblanks, but allowing specific fields only
@@ -556,3 +556,4 @@
 * Changed "Email Requested Signature with PDF Attachment" to default ON except in Legacy mode
 * Changed "Process Signatures In Page (Synchronously)" to default OFF except in Legacy mode
 * Changed "Create Lead on Save" to default OFF except in Legacy mode
+* New version of the Implementation Guide
