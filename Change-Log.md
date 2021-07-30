@@ -538,8 +538,8 @@
 * Pre-cached Form Elements for decreased VF page load time
 * Skip PDF Attachment field for Email Template PDF options
 
-# 4.11 LIMITED RELEASE (to 4.11.9)
-6/8/2021 to 7/20/2021
+# 4.11 LIMITED RELEASE (to 4.11.15)
+6/8/2021 to 7/30/2021
 
 * New FormType parameters for unique Legal Text and Signature URLs between ExperienceIds
 * New hideblankfields parameter, similar to hideblanks, but allowing specific fields only
