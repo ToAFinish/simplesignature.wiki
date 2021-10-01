@@ -558,8 +558,8 @@
 * Changed "Create Lead on Save" to default OFF except in Legacy mode
 * New version of the Implementation Guide
 
-# 4.12 MAJOR RELEASE (to 4.12.21)
-8/10/2021 to 9/24/2021
+# 4.12 MAJOR RELEASE (to 4.12.22)
+8/10/2021 to 10/1/2021
 
 * Consolidation of tabs in the Configure page
 * New "Email Templates" tab in the Configure page, with WYSIWYG email editor for Custom templates
@@ -567,3 +567,5 @@
 * New version of the Implementation Guide
 * Support for User Signatures in Visualforce PDFs
 * Misc. Bug Fixes
+* Re-authorization options in the configure page if the environment has changed
+
