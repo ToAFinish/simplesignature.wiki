@@ -538,8 +538,8 @@
 * Pre-cached Form Elements for decreased VF page load time
 * Skip PDF Attachment field for Email Template PDF options
 
-# 4.11 LIMITED RELEASE (to 4.11.15)
-6/8/2021 to 7/30/2021
+# 4.11 LIMITED RELEASE (to 4.11.17)
+6/8/2021 to 2/8/2022
 
 * New FormType parameters for unique Legal Text and Signature URLs between ExperienceIds
 * New hideblankfields parameter, similar to hideblanks, but allowing specific fields only
@@ -558,8 +558,8 @@
 * Changed "Create Lead on Save" to default OFF except in Legacy mode
 * New version of the Implementation Guide
 
-# 4.12 MAJOR RELEASE (to 4.12.23)
-8/10/2021 to 10/4/2021
+# 4.12 MAJOR RELEASE (to 4.12.49)
+8/10/2021 to 5/2/2022
 
 * Consolidation of tabs in the Configure page
 * New "Email Templates" tab in the Configure page, with WYSIWYG email editor for Custom templates
@@ -568,3 +568,30 @@
 * Support for User Signatures in Visualforce PDFs
 * Misc. Bug Fixes
 * Re-authorization options in the configure page if the environment has changed
+* Required fields on the fieldset
+
+# 4.13 MAJOR RELEASE (to 4.13.15) + 4.14.x and 4.15.x
+11/26/2021 to 2/1/2022
+
+* Option to Regenerate PDFs for each Signature Step
+* New RequiredUploads parameter for requiring files to be uploaded when signing (BETA)
+* Translation feature to enable label lengthening and translation into multiple languages (BETA)
+* Required field improvements
+* Digital Fingerprint fix in Lightning Component 
+* Misc. Bug fixes
+
+# 4.16 MAJOR RELEASE (to 4.16.51)
+1/24/2022 to 6/29/2022
+
+* Upload warning for files over 2MBs
+* New AutoAgree parameter for automatically agreeing to e-Signature
+* New SubmitButton parameter for changing the Submit button name
+* Google Docs Related List Sorting using #SORT
+* Google Docs Related List Filtering using #FILTER
+* Failed Merges now deleting Google Docs copies 
+* Google Docs formatting of large text/HTML fields
+* Signature button to insert signature in Google Docs template
+* Counter Signature button to insert signature in Google Docs template
+* Date/Time time zone fix for related lists in Google Docs
+* "Not Approved" signature status support
+* Misc. Bug fixes
