@@ -580,8 +580,8 @@
 * Digital Fingerprint fix in Lightning Component 
 * Misc. Bug fixes
 
-# 4.16 MAJOR RELEASE (to 4.16.51)
-1/24/2022 to 6/29/2022
+# 4.16 MAJOR RELEASE (to 4.16.71)
+1/24/2022 to 12/22/2022
 
 * Upload warning for files over 2MBs
 * New AutoAgree parameter for automatically agreeing to e-Signature
@@ -595,3 +595,4 @@
 * Date/Time time zone fix for related lists in Google Docs
 * "Not Approved" signature status support
 * Misc. Bug fixes
+* Noted Google Docs Native Integration deprecation
