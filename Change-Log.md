@@ -596,14 +596,37 @@
 * "Not Approved" signature status support
 * Misc. Bug fixes
 * Noted Google Docs Native Integration deprecation
+* Added package version # to Configure page
 
 # 4.19 MAJOR RELEASE (to 4.19.37)
 12/6/2023 to 6/25/2024
 
+* New requestedpdfnamepreview parameter for naming preview PDF attachments
+* New emailwithexternallimits parameter for emailing inside the 5,000 daily email limit (unconnected to leads/contacts)
+* New button to download PDF from signature page
+* New mobile signature page buttons
+* Added Education Cloud objects to available objects for Google Docs integration
+* Fixed non-Standard objects for Google Docs integration 
+* Fixed business logic when using wet/paper option for signature pages
+* Fixed issue with email on Signature being different from parent Contact/Lead
+* Changed preview PDF on signature page to standard PDF browser embed
+* Re-enabled table filters in Google Docs templates
+* Complete re-review of all security around Signature Requests and fixes where needed to enforce compliance
+* Tweaked error management in Warnings tab 
+* Added support for (nonstandard) creation of Signature requests in "Emailed" status
+* Misc bug fixes
+
+# 4.20 (UNRELEASED) (to 4.20.4)
+2/23/2024 to 5/15/2024
+
+* Refactoring and streamlining code
+
 # 4.21 MAJOR RELEASE (to 4.21.10)
 5/14/2024 to 6/28/2024
 
-
-
-
+* Added Flow plugin "showattachmentid" file support (in addition to Attachments)
+* New "Logo Static Resource" and "Logo Style" settings for changing the signature page logo
+* New "Field Area" and "Signature Pad" CSS settings for changing width/placement of signature components
+* Added support for the "submissiontype" tabs inside the Flow plugin
+* Misc bug fixes
 
