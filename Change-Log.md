@@ -598,8 +598,8 @@
 * Noted Google Docs Native Integration deprecation
 * Added package version # to Configure page
 
-# 4.19 MAJOR RELEASE (to 4.19.37)
-12/6/2023 to 6/25/2024
+# 4.19 MAJOR RELEASE (to 4.19.38)
+12/6/2023 to 7/12/2024
 
 * New requestedpdfnamepreview parameter for naming preview PDF attachments
 * New emailwithexternallimits parameter for emailing inside the 5,000 daily email limit (unconnected to leads/contacts)
@@ -614,6 +614,7 @@
 * Complete re-review of all security around Signature Requests and fixes where needed to enforce compliance
 * Tweaked error management in Warnings tab 
 * Added support for (nonstandard) creation of Signature requests in "Emailed" status
+* Fix for Signatures on some Android browsers in Mobile
 * Misc bug fixes
 
 # 4.20 (UNRELEASED) (to 4.20.4)
@@ -621,12 +622,14 @@
 
 * Refactoring and streamlining code
 
-# 4.21 MAJOR RELEASE (to 4.21.10)
-5/14/2024 to 6/28/2024
+# 4.21 MAJOR RELEASE (to 4.21.14)
+5/14/2024 to 7/26/2024
 
 * Added Flow plugin "showattachmentid" file support (in addition to Attachments)
 * New "Logo Static Resource" and "Logo Style" settings for changing the signature page logo
 * New "Field Area" and "Signature Pad" CSS settings for changing width/placement of signature components
 * Added support for the "submissiontype" tabs inside the Flow plugin
+* Maintenance tab Re-Request fixes to work like "Re-Send" button on Signature
+* Automated Lead/Contact population on Step records based on Email address
 * Misc bug fixes
 
