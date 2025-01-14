@@ -617,13 +617,13 @@
 * Fix for Signatures on some Android browsers in Mobile
 * Misc bug fixes
 
-# 4.20 (UNRELEASED) (to 4.20.4)
+# 4.20 (UNRELEASED VERSION)
 2/23/2024 to 5/15/2024
 
 * Refactoring and streamlining code
 
-# 4.21 MAJOR RELEASE (to 4.21.14)
-5/14/2024 to 7/26/2024
+# 4.21 MAJOR RELEASE (to 4.21.26)
+5/14/2024 to 11/20/2024
 
 * Added Flow plugin "showattachmentid" file support (in addition to Attachments)
 * New "Logo Static Resource" and "Logo Style" settings for changing the signature page logo
@@ -632,4 +632,24 @@
 * Maintenance tab Re-Request fixes to work like "Re-Send" button on Signature
 * Automated Lead/Contact population on Step records based on Email address
 * Misc bug fixes
+* Embedded PDF fixes on Signature Request Site page
+* Other CC Email(s) field enablement for copying signature requests to other emails
+* Google Doc Preview changes
+* Experience ID fix for Signature Requests created outside app
 
+# 4.22-26 (UNRELEASED VERSIONS)
+8/22/2024 to 10/11/2024
+
+* Refactoring and streamlining code, testing
+
+# 4.27 MAJOR RELEASE (to 4.27.25)
+10/14/2024 to 1/7/2025
+
+* App translated into: German, Spanish, French, Italian, Japanese, Korean, Dutch, Portuguese, and Chinese (Simplified)
+* New LW Flow Components
+* Google Docs Preview fix for Digital Experiences (Communities/Portals)
+* Final PDF in Digital Experience rights enablement
+* Maintenance Tab: Email Template dropdown
+* Maintenance Tab: Request Form dropdown
+* Maintenance Tab: Automated maintenance task description
+* Email Template fix for clients manually working on code
