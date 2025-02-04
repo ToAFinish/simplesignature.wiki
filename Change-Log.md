@@ -642,8 +642,8 @@
 
 * Refactoring and streamlining code, testing
 
-# 4.27 MAJOR RELEASE (to 4.27.25)
-10/14/2024 to 1/7/2025
+# 4.27 MAJOR RELEASE (to 4.27.27)
+10/14/2024 to 1/20/2025
 
 * App translated into: German, Spanish, French, Italian, Japanese, Korean, Dutch, Portuguese, and Chinese (Simplified)
 * New LW Flow Components
@@ -653,3 +653,7 @@
 * Maintenance Tab: Request Form dropdown
 * Maintenance Tab: Automated maintenance task description
 * Email Template fix for clients manually working on code
+* Salesforce API version update to 60.0+
+* Update to fix "must occur between <apex:form></apex:form> tags" error
+* Misc. Security Fixes
+
