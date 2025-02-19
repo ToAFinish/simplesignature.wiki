@@ -580,8 +580,8 @@
 * Digital Fingerprint fix in Lightning Component 
 * Misc. Bug fixes
 
-# 4.16 MAJOR RELEASE (to 4.16.112)
-1/24/2022 to 2/9/2024
+# 4.16 MAJOR RELEASE (to 4.16.115) LAST VERSION FOR PROFESSIONAL EDITION
+1/24/2022 to 2/19/2025
 
 * Upload warning for files over 2MBs
 * New AutoAgree parameter for automatically agreeing to e-Signature
@@ -597,6 +597,7 @@
 * Misc. Bug fixes
 * Noted Google Docs Native Integration deprecation
 * Added package version # to Configure page
+# Update to Salesforce API v60.0 for most package components
 
 # 4.19 MAJOR RELEASE (to 4.19.38)
 12/6/2023 to 7/12/2024
@@ -642,8 +643,8 @@
 
 * Refactoring and streamlining code, testing
 
-# 4.27 MAJOR RELEASE (to 4.27.27)
-10/14/2024 to 1/20/2025
+# 4.27 MAJOR RELEASE (to 4.27.30)
+10/14/2024 to 2/18/2025
 
 * App translated into: German, Spanish, French, Italian, Japanese, Korean, Dutch, Portuguese, and Chinese (Simplified)
 * New LW Flow Components
@@ -656,4 +657,4 @@
 * Salesforce API version update to 60.0+
 * Update to fix "must occur between <apex:form></apex:form> tags" error
 * Misc. Security Fixes
-
+* Implementation of numerical digit formatting for Google Docs 
