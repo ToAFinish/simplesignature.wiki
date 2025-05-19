@@ -599,8 +599,8 @@
 * Added package version # to Configure page
 # Update to Salesforce API v60.0 for most package components
 
-# 4.19 MAJOR RELEASE (to 4.19.38)
-12/6/2023 to 7/12/2024
+# 4.19 MAJOR RELEASE (to 4.19.45) LAST RELEASE WITH PROFESSIONAL EDITION SUPPORT
+12/6/2023 to 4/27/2025
 
 * New requestedpdfnamepreview parameter for naming preview PDF attachments
 * New emailwithexternallimits parameter for emailing inside the 5,000 daily email limit (unconnected to leads/contacts)
@@ -617,6 +617,7 @@
 * Added support for (nonstandard) creation of Signature requests in "Emailed" status
 * Fix for Signatures on some Android browsers in Mobile
 * Misc bug fixes
+* Fix for multi-step requests with duplicate contact records
 
 # 4.20 (UNRELEASED VERSION)
 2/23/2024 to 5/15/2024
@@ -643,8 +644,8 @@
 
 * Refactoring and streamlining code, testing
 
-# 4.27 MAJOR RELEASE (to 4.27.30)
-10/14/2024 to 2/18/2025
+# 4.27 MAJOR RELEASE (to 4.27.43)
+10/14/2024 to 3/24/2025
 
 * App translated into: German, Spanish, French, Italian, Japanese, Korean, Dutch, Portuguese, and Chinese (Simplified)
 * New LW Flow Components
@@ -658,3 +659,18 @@
 * Update to fix "must occur between <apex:form></apex:form> tags" error
 * Misc. Security Fixes
 * Implementation of numerical digit formatting for Google Docs 
+* Handling of Preview PDF error when wrong Experience ID is used
+
+# 4.29 MAJOR RELEASE (to 4.29.21)
+3/18/2025 to 5/19/2025
+
+* Fix for templates using Visualforce via the Templates object
+* UploadRequired feature now pushing image to Rich Text fields
+* Fix for multi-step requests with duplicate contact records
+* New "multisignature" parameter, allowing up to 5 signatures on form
+* Support for up to 5 signatures individually on Google Docs template
+* New "pdfheight" parameter in Google Docs preview on form
+* Fix for client editing of email template name (not label)
+* Cleanup Maintenance job fixes for preview PDFs
+
+
