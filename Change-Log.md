@@ -661,16 +661,16 @@
 * Implementation of numerical digit formatting for Google Docs 
 * Handling of Preview PDF error when wrong Experience ID is used
 
-# 4.29 MAJOR RELEASE (to 4.29.21)
-3/18/2025 to 5/19/2025
+# 4.29 MAJOR RELEASE (to 4.29.26)
+3/18/2025 to 5/27/2025
 
 * Fix for templates using Visualforce via the Templates object
-* UploadRequired feature now pushing image to Rich Text fields
+* requireduploads feature now pushing image to Rich Text fields
+* Matching new "optionaluploads" parameter added
 * Fix for multi-step requests with duplicate contact records
 * New "multisignature" parameter, allowing up to 5 signatures on form
 * Support for up to 5 signatures individually on Google Docs template
 * New "pdfheight" parameter in Google Docs preview on form
 * Fix for client editing of email template name (not label)
 * Cleanup Maintenance job fixes for preview PDFs
-
 
