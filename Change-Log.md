@@ -186,4 +186,10 @@
 * Badly formatted URL parameter handling
 * URL Encryption Improvements
 * QR Code Generation on Signature Requests from Actions
-* Misc Fixes.
+* Misc Fixes
+
+# 4.30-31 (UNRELEASED VERSIONS)
+6/9/2025 to 8/27/2025
+
+* Test Coverage Increase
+* Security Improvements for Security Review
