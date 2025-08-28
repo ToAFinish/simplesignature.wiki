@@ -152,8 +152,8 @@
 
 * Refactoring and streamlining code, testing
 
-# 4.27 MAJOR RELEASE (to 4.27.43)
-10/14/2024 to 3/24/2025
+# 4.27 MAJOR RELEASE (to 4.27.45)
+10/14/2024 to 6/3/2025
 
 * App translated into: German, Spanish, French, Italian, Japanese, Korean, Dutch, Portuguese, and Chinese (Simplified)
 * New LW Flow Components
@@ -168,9 +168,10 @@
 * Misc. Security Fixes
 * Implementation of numerical digit formatting for Google Docs 
 * Handling of Preview PDF error when wrong Experience ID is used
+* Sunsetting of "Preload" functionality for Signature Forms
 
-# 4.29 MAJOR RELEASE (to 4.29.26)
-3/18/2025 to 5/27/2025
+# 4.29 MAJOR RELEASE (to 4.29.38)
+3/18/2025 to 8/19/2025
 
 * Fix for templates using Visualforce via the Templates object
 * requireduploads feature now pushing image to Rich Text fields
@@ -181,4 +182,8 @@
 * New "pdfheight" parameter in Google Docs preview on form
 * Fix for client editing of email template name (not label)
 * Cleanup Maintenance job fixes for preview PDFs
-
+* Error handling around 2MB file upload limit
+* Badly formatted URL parameter handling
+* URL Encryption Improvements
+* QR Code Generation on Signature Requests from Actions
+* Misc Fixes.
