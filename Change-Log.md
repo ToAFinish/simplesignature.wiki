@@ -193,3 +193,4 @@
 
 * Test Coverage Increase
 * Security Improvements for Security Review
+* Feature planned components for v5.0
