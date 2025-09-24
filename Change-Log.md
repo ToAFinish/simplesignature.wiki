@@ -194,3 +194,11 @@
 * Test Coverage Increase
 * Security Improvements for Security Review
 * Future planned components for v5.0
+
+# 5.0/5.1 MAJOR RELEASE (to 5.1.5)
+9/7/2025 to 9/24/2025
+
+* New logo/branding colors
+* Revamped alerts when signing (warnings, errors, signature notices)
+* Required fields indication cleanup
+* Incorporation of fixes from security review
