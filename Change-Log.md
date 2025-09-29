@@ -195,7 +195,7 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.15)
+# 5.0/5.1 MAJOR RELEASE (to 5.1.14)
 9/7/2025 to 9/26/2025
 
 * New logo/branding colors
