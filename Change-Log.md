@@ -203,3 +203,4 @@
 * Required fields indication cleanup
 * Incorporation of fixes from security review
 * Fixes for security on Portal/Community users
+* Removed "display:flow-root" style due to bug in some orgs
