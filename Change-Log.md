@@ -195,8 +195,8 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.33)
-9/7/2025 to 12/3/2025
+# 5.0/5.1 MAJOR RELEASE (to 5.1.36)
+9/7/2025 to 1/5/2026
 
 * New logo/branding colors
 * Revamped alerts when signing (warnings, errors, signature notices)
@@ -205,3 +205,4 @@
 * Fixes for security on Portal/Community users
 * Removed "display:flow-root" style due to bug in some orgs
 * Signature form width readjustment
+* HTML/Rich text support when merging data into Google Docs
