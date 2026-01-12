@@ -204,5 +204,6 @@
 * Incorporation of fixes from security review
 * Fixes for security on Portal/Community users
 * Removed "display:flow-root" style due to bug in some orgs
+* Fix for duplicate signatures on a single form
 * Signature form width readjustment
 * HTML/Rich text support when merging data into Google Docs
