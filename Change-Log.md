@@ -195,8 +195,8 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.36)
-9/7/2025 to 1/5/2026
+# 5.0/5.1 MAJOR RELEASE (to 5.1.39)
+9/7/2025 to 1/28/2026
 
 * New logo/branding colors
 * Revamped alerts when signing (warnings, errors, signature notices)
@@ -207,3 +207,4 @@
 * Fix for duplicate signatures on a single form
 * Signature form width readjustment
 * HTML/Rich text support when merging data into Google Docs
+* Misc. UI Signature Form improvements
