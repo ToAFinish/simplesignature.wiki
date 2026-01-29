@@ -208,3 +208,4 @@
 * Signature form width readjustment
 * HTML/Rich text support when merging data into Google Docs
 * Misc. UI Signature Form improvements
+* Salesforce Spring '26 release tested
