@@ -195,8 +195,8 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.40)
-9/7/2025 to 1/30/2026
+# 5.0/5.1 MAJOR RELEASE (to 5.1.43)
+9/7/2025 to 2/3/2026
 
 * New logo/branding colors
 * Revamped alerts when signing (warnings, errors, signature notices)
@@ -209,3 +209,6 @@
 * HTML/Rich text support when merging data into Google Docs
 * Misc. UI Signature Form improvements
 * Salesforce Spring '26 release tested
+* Support to default Experience ID
+* FormType support for multiple signature URLs
+
