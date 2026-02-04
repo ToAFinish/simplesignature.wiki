@@ -195,8 +195,8 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.43)
-9/7/2025 to 2/3/2026
+# 5.0/5.1 MAJOR RELEASE (to 5.1.44)
+9/7/2025 to 2/4/2026
 
 * New logo/branding colors
 * Revamped alerts when signing (warnings, errors, signature notices)
