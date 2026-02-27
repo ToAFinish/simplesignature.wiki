@@ -195,7 +195,7 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.50)
+# 5.0/5.1 MAJOR RELEASE (to 5.1.51)
 9/7/2025 to 2/26/2026
 
 * New logo/branding colors
@@ -213,3 +213,5 @@
 * FormType support for multiple signature URLs
 * Free version bug fix for loading issue
 * Fixed Google Docs preview bug with State/Country picklist orgs
+* Added support for the standard Knowledge object
+
