@@ -195,8 +195,8 @@
 * Security Improvements for Security Review
 * Future planned components for v5.0
 
-# 5.0/5.1 MAJOR RELEASE (to 5.1.51)
-9/7/2025 to 2/26/2026
+# 5.0/5.1 MAJOR RELEASE (to 5.1.56)
+9/7/2025 to 3/25/2026
 
 * New logo/branding colors
 * Revamped alerts when signing (warnings, errors, signature notices)
@@ -214,4 +214,4 @@
 * Free version bug fix for loading issue
 * Fixed Google Docs preview bug with State/Country picklist orgs
 * Added support for the standard Knowledge object
-
+* Misc fixes
