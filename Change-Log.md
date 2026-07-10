@@ -217,11 +217,17 @@
 * Fix for PDF title set to Requested Form PDF name
 * Misc fixes
 
-# 5.6 MAJOR RELEASE (to 5.6.4)
-5/20/2026 to 5/27/2026
+# 5.6 MAJOR RELEASE (to 5.6.7)
+5/20/2026 to 6/3/2026
 
 * Security updates from latest Salesforce Security Review
 * New Feature: different Send From email addresses per Form Type
 * Security change from Connected App to External Client App for Google Docs API
 * Fix for Google Docs merges under certain conditions
+
+# 5.7 MAJOR RELEASE (to 5.7.2)
+7/8/2026 to 7/10/2026
+
+* Removal of Connected App, introducing External Client App usage
+* Revamped audit report PDF (Print button) to include touches and other info
 
