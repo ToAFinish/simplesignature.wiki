@@ -225,11 +225,18 @@
 * Security change from Connected App to External Client App for Google Docs API
 * Fix for Google Docs merges under certain conditions
 
-# 5.7 MAJOR RELEASE (to 5.7.18)
-7/8/2026 to 7/24/2026
+# 5.7 MAJOR RELEASE (to 5.7.33)
+7/8/2026 to 8/7/2026
 
 * Removal of Connected App, introducing External Client App usage
 * Revamped audit report PDF (Print button) to include touches and other info
 * New option to enforce collection of location when signing
 * Fixes for new External Client App connections using platform or community licenses
-
+* Fixes for Authentication issue with Sites
+* But Fix for Signature Experience Import
+* Updates to support older code for custom Aura components
+* Support for requiring lookup fields on Signature forms
+* Fix to surface error screen when attempting to re-sign
+* New "Require Location" option on Configure page
+* Fix for rURL parameter
+* Misc bug fixes and code improvements
