@@ -225,8 +225,8 @@
 * Security change from Connected App to External Client App for Google Docs API
 * Fix for Google Docs merges under certain conditions
 
-# 5.7 MAJOR RELEASE (to 5.7.50)
-7/8/2026 to 8/24/2026
+# 5.7 MAJOR RELEASE (to 5.7.52)
+7/8/2026 to 8/25/2026
 
 * Removal of Connected App, introducing External Client App usage
 * Revamped audit report PDF (Print button) to include touches and other info
