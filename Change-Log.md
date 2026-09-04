@@ -234,7 +234,7 @@
 * New "Require Location" option to enforce collection of location when signing
 * Fixes for new External Client App connections using platform or community licenses
 * Fixes for Authentication issue with Sites
-* But Fix for Signature Experience Import
+* Fix for Signature Experience Import
 * Updates to support older code for custom Aura components
 * Support for requiring lookup fields on Signature forms
 * Fix to surface error screen when attempting to re-sign
