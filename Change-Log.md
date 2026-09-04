@@ -231,14 +231,13 @@
 * Removal of Connected App, introducing External Client App usage
 * Addition of Scheduled Apex job to refresh ECA's authorization
 * Revamped audit report PDF (Print button) to include touches and other info
-* New option to enforce collection of location when signing
+* New "Require Location" option to enforce collection of location when signing
 * Fixes for new External Client App connections using platform or community licenses
 * Fixes for Authentication issue with Sites
 * But Fix for Signature Experience Import
 * Updates to support older code for custom Aura components
 * Support for requiring lookup fields on Signature forms
 * Fix to surface error screen when attempting to re-sign
-* New "Require Location" option on Configure page
 * New "Initials" parameter, requiring signer initials
 * Fix for rURL parameter
 * Misc bug fixes and code improvements
