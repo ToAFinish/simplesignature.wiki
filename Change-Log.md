@@ -242,7 +242,7 @@
 * Fix for rURL parameter
 * Misc bug fixes and code improvements
 
-# 5.8 MAJOR RELEASE (to 5.8.8)
+# 5.8 MAJOR RELEASE (to 5.8.10)
 9/11/2026 to 9/23/2026
 
 * Certification of working in Salesforce Winter '27 (5.8.1)
